@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>布丁推箱子</title>
+    <!-- 注意：如果您的仓库名称不是 username.github.io，需要修改资源路径 -->
+    <!-- 例如：如果仓库名称是 hello，则改为：/hello/style.css -->
+    <link rel="stylesheet" href="style.css">
+    
+    <!-- 微信分享优化 -->
+    <meta property="og:title" content="布丁推箱子" />
+    <meta property="og:description" content="一款可爱的布丁推箱子游戏，手机上也能玩！" />
+    <meta property="og:image" content="https://via.placeholder.com/1200x630/3498db/ffffff?text=布丁推箱子" />
+    <meta property="og:url" content="" /> <!-- 部署后替换为您的实际域名 -->
+    
+    <!-- 微信浏览器优化 -->
+    <meta name="format-detection" content="telephone=no">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black">
+</head>
+<body>
+    <div class="game-container">
+        <h1>布丁推箱子</h1>
+        <div class="game-info">
+            <div class="level-info">关卡: <span id="level-number">1</span></div>
+        </div>
+        <canvas id="gameCanvas" width="400" height="400"></canvas>
+        
+        <!-- 手机端触摸控制 -->
+        <div class="mobile-controls">
+            <div class="control-row">
+                <button class="control-btn" id="btn-up">↑</button>
+            </div>
+            <div class="control-row">
+                <button class="control-btn" id="btn-left">←</button>
+                <button class="control-btn" id="btn-down">↓</button>
+                <button class="control-btn" id="btn-right">→</button>
+            </div>
+            <div class="control-row">
+                <button class="control-btn control-btn-small" id="reset-btn">重置</button>
+                <button class="control-btn control-btn-small" id="next-level-btn">下一关</button>
+            </div>
+        </div>
+        
+        <!-- 网页端控制说明 -->
+        <div class="web-controls">
+            <p>使用方向键或WASD键移动角色</p>
+            <button id="web-reset-btn">重置关卡</button>
+            <button id="web-next-level-btn">下一关</button>
+        </div>
+    </div>
+    <!-- 注意：如果您的仓库名称不是 username.github.io，需要修改资源路径 -->
+    <!-- 例如：如果仓库名称是 hello，则改为：/hello/game.js -->
+    <script src="game.js"></script>
+</body>
+</html>
